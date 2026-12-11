@@ -1,0 +1,90 @@
+canonical_name,train_header,validation_header,group,data_type,units_or_levels,description,notes
+id,ID,ID,identifier,string,Anonymized record identifier,Anonymized participant identifier preserved from the source matrix.,Validation IDs are non-sequential but remain anonymized.
+sex,Sex,Sex,demographic,categorical,m; f,Biological sex as recorded in the source spreadsheet.,No missing values observed.
+age_years,Age,Age,demographic,numeric,years,"Age at assessment, in years.",Observed ranges: training 15-78; validation 30-74.
+post_onset_months,Post onset,Post onset,clinical,numeric,months post-stroke onset,Time from stroke onset to assessment.,Observed ranges: training 3-192; validation 3-87.
+n_strokes,N of strokes,N of strokes,clinical,integer,count,Number of strokes reported for the participant.,All observed values are 1 in both files.
+stroke_type,Stroke type,Stroke type,clinical,categorical,ischemic / hemorrhagic,Stroke etiology category.,"Training file uses full labels (ischemic, hemorrhagic); validation file uses shorthand labels (ischem, hemorr)."
+handedness,Handedness,Handedness,clinical,categorical,right; left; ambidextrous; relearnt left; NA,Handedness as recorded in the source spreadsheet.,Validation file contains only right and NA.
+aphasia_type,Aphasia Type,Aphasia Type,label,categorical,Acoustic-mnestic; Afferent motor; Complex motor; Dynamic; Dysarthria; Efferent motor; Sensory,Seven-class language/speech disorder label used for the type-classification task.,"Validation file contains capitalization and trailing-space variants (for example Acoustic-Mnestic, Efferent Motor, Efferent Motor )."
+fluency_type,Fluency type,Fluency,label,categorical,Fluent; Non-fluent; Dysarthria,Fluency grouping derived from the language/speech disorder label.,"Header differs across files: training uses Fluency type, validation uses Fluency."
+severity_level,Aphasia_severity,Severity,label,ordinal,0; 1; 2; 3; 4; 5,Ordinal severity label used for the severity-classification task.,"Header differs across files: training uses Aphasia_severity, validation uses Severity. Distribution is training 39/62/75/43/35/50 and validation 10/2/14/4/5/6 for levels 0-5."
+cinmid_gm,CinMid - GM,CinMid-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled CinMid-GM in the source matrices.,
+pariinf_gm,PariInf - GM,PariInf-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled PariInf-GM in the source matrices.,
+frsupmed_gm,FrSupMed - GM,FrSupMed-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrSupMed-GM in the source matrices.,
+temppsup_gm,TempPSup - GM,TempPSup-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled TempPSup-GM in the source matrices.,
+angular_gm,Angular - GM,Angular-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Angular-GM in the source matrices.,
+tempsup_gm,TempSup - GM,TempSup-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled TempSup-GM in the source matrices.,
+calcarine_gm,Calcarine - GM,Calcarine-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Calcarine-GM in the source matrices.,
+amygdala_gm,Amygdala - GM,Amygdala-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Amygdala-GM in the source matrices.,
+roloper_gm,RolOper - GM,RolOper-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled RolOper-GM in the source matrices.,
+insula_gm,Insula - GM,Insula-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Insula-GM in the source matrices.,
+heschl_gm,Heschl - GM,Heschl-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Heschl-GM in the source matrices.,
+frinftri_gm,FrInfTri - GM,FrInfTri-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrInfTri-GM in the source matrices.,
+frinforb_gm,FrInfOrb - GM,FrInfOrb-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrInfOrb-GM in the source matrices.,
+occinf_gm,OccInf - GM,OccInf-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled OccInf-GM in the source matrices.,
+occmid_gm,OccMid - GM,OccMid-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled OccMid-GM in the source matrices.,
+frmid_gm,FrMid - GM,FrMid-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrMid-GM in the source matrices.,
+lingual_gm,Lingual - GM,Lingual-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Lingual-GM in the source matrices.,
+tempmid_gm,TempMid - GM,TempMid-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled TempMid-GM in the source matrices.,
+rectus_gm,Rectus - GM,Rectus-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Rectus-GM in the source matrices.,
+precuneus_gm,Precuneus - GM,Precuneus-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Precuneus-GM in the source matrices.,
+cuneus_gm,Cuneus - GM,Cuneus-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Cuneus-GM in the source matrices.,
+olfactory_gm,Olfactory - GM,Olfactory-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Olfactory-GM in the source matrices.,
+frsuporb_gm,FrSupOrb - GM,FrSupOrb-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrSupOrb-GM in the source matrices.,
+tempinf_gm,TempInf - GM,TempInf-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled TempInf-GM in the source matrices.,
+cingant_gm,CingAnt - GM,CingAnt-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled CingAnt-GM in the source matrices.,
+paraclob_gm,ParacLob - GM,ParacLob-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled ParacLob-GM in the source matrices.,
+caudate_gm,Caudate - GM,Caudate-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Caudate-GM in the source matrices.,
+pallidum_gm,Pallidum - GM,Pallidum-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Pallidum-GM in the source matrices.,
+supramarg_gm,SupraMarg - GM,SupraMarg-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled SupraMarg-GM in the source matrices.,
+postcentral_gm,Postcentral - GM,Postcentral-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Postcentral-GM in the source matrices.,
+parisup_gm,PariSup - GM,PariSup-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled PariSup-GM in the source matrices.,
+temppmid_gm,TempPMid - GM,TempPMid-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled TempPMid-GM in the source matrices.,
+thalamus_gm,Thalamus - GM,Thalamus-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Thalamus-GM in the source matrices.,
+hc_gm,HC - GM,HC-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled HC-GM in the source matrices.,
+precentral_gm,Precentral - GM,Precentral-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Precentral-GM in the source matrices.,
+occsup_gm,OccSup - GM,OccSup-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled OccSup-GM in the source matrices.,
+frsup_gm,FrSup - GM,FrSup-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrSup-GM in the source matrices.,
+frinfop_gm,FrInfOp - GM,FrInfOp-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled FrInfOp-GM in the source matrices.,
+fusiform_gm,Fusiform - GM,Fusiform-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Fusiform-GM in the source matrices.,
+putamen_gm,Putamen - GM,Putamen-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled Putamen-GM in the source matrices.,
+phc_gm,PHРЎ - GM,PHС-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled PHC-GM in the source matrices.,Source headers contain an encoding artifact for PHC; canonical name uses PHC.
+sma_gm,SMA - GM,SMA-GM,gray_matter_predictor,numeric,proportion damaged (0-1),Gray-matter lesion proportion for the region labeled SMA-GM in the source matrices.,
+cing_wm,Cing-WM,Cing-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Cing-WM in the source matrices.,
+at_wm,AT-WM,AT-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled AT-WM in the source matrices.,
+face_u_wm,Face U - WM,FaceU-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Face U-WM in the source matrices.,Spacing differs between training and validation headers only.
+ifof_wm,IFOF - WM,IFOF-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled IFOF-WM in the source matrices.,
+or_wm,OR - WM,OR-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled OR-WM in the source matrices.,
+pons_wm,Pons - WM,Pons-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Pons-WM in the source matrices.,
+fil_wm,FIL - WM,FIL-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIL-WM in the source matrices.,
+unc_wm,Unc - WM,Unc-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Unc-WM in the source matrices.,
+fit1_wm,FIT1 - WM,FIT1-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIT1-WM in the source matrices.,
+fs_wm,FS - WM,FS-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FS-WM in the source matrices.,
+ilf_wm,ILF - WM,ILF-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled ILF-WM in the source matrices.,
+slf_ii_wm,SLF-II - WM,SLF-II-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled SLF-II-WM in the source matrices.,
+handmid_u_wm,Handmid U - WM,HandmidU-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Handmid U-WM in the source matrices.,Spacing differs between training and validation headers only.
+paracentr_u_wm,Paracentr U - WM,ParacentrU-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Paracentr U-WM in the source matrices.,Spacing differs between training and validation headers only.
+fc_wm,FC - WM,FC-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FC-WM in the source matrices.,
+afant_wm,Afant - WM,Afant-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Afant-WM in the source matrices.,
+cing_ant_wm,Cing ant - WM,CingAnt-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Cing ant-WM in the source matrices.,Spacing differs between training and validation headers only.
+aflong_wm,Aflong - WM,Aflong-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Aflong-WM in the source matrices.,
+fit4_wm,FIT4 - WM,FIT4-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIT4-WM in the source matrices.,
+fit3_wm,FIT3 - WM,FIT3-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIT3-WM in the source matrices.,
+cp_wm,CP - WM,CP-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled CP-WM in the source matrices.,
+ac_wm,AC - WM,AC-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled AC-WM in the source matrices.,
+afpost_wm,Afpost - WM,Afpost-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Afpost-WM in the source matrices.,
+cs_wm,CS - WM,CS-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled CS-WM in the source matrices.,
+fit2_wm,FIT2 - WM,FIT2-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIT2-WM in the source matrices.,
+fit5_wm,FIT5 - WM,FIT5-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FIT5-WM in the source matrices.,
+slf_iii_wm,SLF-III - WM,SLF-III-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled SLF-III-WM in the source matrices.,
+fat_wm,FAT - WM,FAT-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FAT-WM in the source matrices.,
+handsup_u_wm,Handsup U - WM,HandsupU-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Handsup U-WM in the source matrices.,Spacing differs between training and validation headers only.
+slf_i_wm,SLF-I - WM,SLF-I-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled SLF-I-WM in the source matrices.,
+fmt_wm,FMT - WM,FMT-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FMT-WM in the source matrices.,
+cc_wm,CC - WM,CC-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled CC-WM in the source matrices.,
+handinf_u_wm,Handinf U - WM,HandinfU-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Handinf U-WM in the source matrices.,Spacing differs between training and validation headers only.
+fsl_wm,FSL - WM,FSL-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FSL-WM in the source matrices.,
+fornix_wm,Fornix - WM,Fornix-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled Fornix-WM in the source matrices.,
+fop_wm,FOP - WM,FOP-WM,white_matter_predictor,numeric,proportion damaged (0-1),White-matter lesion proportion for the tract labeled FOP-WM in the source matrices.,
+lesion_volume,Lesion volume,Lesion volume,imaging_summary,numeric,volume units as exported by the source FSL pipeline,Total lesion volume per participant.,Observed ranges: training 465-569938; validation 19291-433154.
